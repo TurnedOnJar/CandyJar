@@ -1,0 +1,15 @@
+[window]
+decorations = "None"
+title = "O-O"
+dynamic_title = false
+
+[selection]
+save_to_clipboard = true
+
+[font]
+normal = { family = "Jetbrains Mono Nerd Font", style = "Regular" }
+size = 8.5
+
+[window.padding]
+y = 6
+x = 6
